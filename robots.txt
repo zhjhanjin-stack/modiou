@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://szmodiouai.pages.dev/sitemap.xml
+
+# 禁止抓取大图目录（节省抓取配额，图片仍可通过页面引用）
+Disallow: /assets/
+
+# Crawl-delay for bots that support it
+Crawl-delay: 1
